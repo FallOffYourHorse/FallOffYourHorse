@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 56 of [Superhuman Streamer](https://anilist.co/manga/202499) (06:25 29 November 2026)
+-   📖 Read chapter 118 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (06:08 29 November 2026)
+-   📖 Plans to read [The Player with 13 Hidden Traits](https://anilist.co/manga/202549) (02:52 29 November 2026)
 -   📖 Read chapter 158 of [Killer Peter](https://anilist.co/manga/170688) (17:24 28 November 2026)
 -   📖 Read chapter 170 of [The Lazy Lord Masters the Sword](https://anilist.co/manga/135325) (17:23 28 November 2026)
--   📖 Read chapter 59 of [Reincarnated as the Grand Duke’s Third Son](https://anilist.co/manga/203471) (17:20 28 November 2026)
--   📖 Read chapter 17 of [Saekkibuteo Sijakaneun Angmasaenghwal](https://anilist.co/manga/216731) (17:17 28 November 2026)
--   📖 Read chapter 18 of [Yongsaneun Swil Su Eopda](https://anilist.co/manga/217324) (17:13 28 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
