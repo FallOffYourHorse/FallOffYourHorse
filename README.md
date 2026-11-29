@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 58 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (13:34 29 November 2026)
+-   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (13:27 29 November 2026)
+-   📖 Read chapter 223 of [The Swordmaster's Son](https://anilist.co/manga/149332) (13:23 29 November 2026)
+-   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (13:21 29 November 2026)
 -   📖 Read chapter 56 of [Superhuman Streamer](https://anilist.co/manga/202499) (06:25 29 November 2026)
--   📖 Read chapter 118 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (06:08 29 November 2026)
--   📖 Plans to read [The Player with 13 Hidden Traits](https://anilist.co/manga/202549) (02:52 29 November 2026)
--   📖 Read chapter 158 of [Killer Peter](https://anilist.co/manga/170688) (17:24 28 November 2026)
--   📖 Read chapter 170 of [The Lazy Lord Masters the Sword](https://anilist.co/manga/135325) (17:23 28 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
