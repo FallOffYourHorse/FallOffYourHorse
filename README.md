@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Plans to read [Resurrection Boy](https://anilist.co/manga/208091) (19:13 29 November 2026)
 -   📖 Read chapter 58 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (13:34 29 November 2026)
 -   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (13:27 29 November 2026)
 -   📖 Read chapter 223 of [The Swordmaster's Son](https://anilist.co/manga/149332) (13:23 29 November 2026)
 -   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (13:21 29 November 2026)
--   📖 Read chapter 56 of [Superhuman Streamer](https://anilist.co/manga/202499) (06:25 29 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
