@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Plans to read [Metsubou Shita Sekai de 4-kyu Ningen to Shite Ikinokoru Houhou](https://anilist.co/manga/220364) (00:54 30 November 2026)
+-   📖 Read chapter 76 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (00:20 30 November 2026)
+-   📖 Read chapter 25 of [Mugen Shougou no Level 1 Hunter](https://anilist.co/manga/218936) (00:13 30 November 2026)
+-   📖 Read chapter 113 of [The Dragon Slayer's Regression on Another Level](https://anilist.co/manga/185978) (00:10 30 November 2026)
 -   📖 Plans to read [Resurrection Boy](https://anilist.co/manga/208091) (19:13 29 November 2026)
--   📖 Read chapter 58 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (13:34 29 November 2026)
--   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (13:27 29 November 2026)
--   📖 Read chapter 223 of [The Swordmaster's Son](https://anilist.co/manga/149332) (13:23 29 November 2026)
--   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (13:21 29 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
