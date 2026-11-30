@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Plans to read [Metsubou Shita Sekai de 4-kyu Ningen to Shite Ikinokoru Houhou](https://anilist.co/manga/220364) (00:54 30 November 2026)
--   📖 Read chapter 76 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (00:20 30 November 2026)
--   📖 Read chapter 25 of [Mugen Shougou no Level 1 Hunter](https://anilist.co/manga/218936) (00:13 30 November 2026)
--   📖 Read chapter 113 of [The Dragon Slayer's Regression on Another Level](https://anilist.co/manga/185978) (00:10 30 November 2026)
--   📖 Plans to read [Resurrection Boy](https://anilist.co/manga/208091) (19:13 29 November 2026)
+-   📖 Read chapter 136 of [Ian the Illegitimate Son Was an Emperor](https://anilist.co/manga/179963) (11:53 30 November 2026)
+-   📖 Read chapter 27 of [Prologue-eseo 30-nyeoni Heulleotda](https://anilist.co/manga/214453) (11:50 30 November 2026)
+-   📖 Read chapter 1 - 20 of [Space Marine-ege Sangtaechangi Saenggim](https://anilist.co/manga/216758) (11:43 30 November 2026)
+-   📖 Read chapter 148 of [That Time I Got Reincarnated as a Slime](https://anilist.co/manga/86399) (10:50 30 November 2026)
+-   📺 Watched episode 1 of [A Tale of the Secret Saint](https://anilist.co/anime/187402) (09:08 30 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
