@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 136 of [Ian the Illegitimate Son Was an Emperor](https://anilist.co/manga/179963) (11:53 30 November 2026)
--   📖 Read chapter 27 of [Prologue-eseo 30-nyeoni Heulleotda](https://anilist.co/manga/214453) (11:50 30 November 2026)
--   📖 Read chapter 1 - 20 of [Space Marine-ege Sangtaechangi Saenggim](https://anilist.co/manga/216758) (11:43 30 November 2026)
--   📖 Read chapter 148 of [That Time I Got Reincarnated as a Slime](https://anilist.co/manga/86399) (10:50 30 November 2026)
--   📺 Watched episode 1 of [A Tale of the Secret Saint](https://anilist.co/anime/187402) (09:08 30 November 2026)
+-   📖 Read chapter 1 - 43 of [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (08:06 01 December 2026)
+-   📖 Plans to read [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (23:30 30 November 2026)
+-   📖 Read chapter 3 - 4 of [Metsubou Shita Sekai de 4-kyu Ningen to Shite Ikinokoru Houhou](https://anilist.co/manga/220364) (23:24 30 November 2026)
+-   📖 Read chapter 137 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (23:19 30 November 2026)
+-   📖 Read chapter 53 of [There's No Such Thing as a Bad Lady](https://anilist.co/manga/206766) (23:15 30 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
