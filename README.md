@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 43 of [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (08:06 01 December 2026)
--   📖 Plans to read [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (23:30 30 November 2026)
--   📖 Read chapter 3 - 4 of [Metsubou Shita Sekai de 4-kyu Ningen to Shite Ikinokoru Houhou](https://anilist.co/manga/220364) (23:24 30 November 2026)
--   📖 Read chapter 137 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (23:19 30 November 2026)
--   📖 Read chapter 53 of [There's No Such Thing as a Bad Lady](https://anilist.co/manga/206766) (23:15 30 November 2026)
+-   📖 Read chapter 11 of [Mollangminjogui Cheonjae Gisa](https://anilist.co/manga/218784) (06:05 02 December 2026)
+-   📖 Read chapter 99 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (06:00 02 December 2026)
+-   📖 Read chapter 117 of [Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku](https://anilist.co/manga/180583) (05:57 02 December 2026)
+-   📖 Read chapter 64 of [Became the Lout First Prince](https://anilist.co/manga/207089) (05:55 02 December 2026)
+-   📖 Read chapter 28 of [The Regressor and the Saintess](https://anilist.co/manga/217902) (05:52 02 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
