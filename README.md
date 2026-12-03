@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 11 of [Mollangminjogui Cheonjae Gisa](https://anilist.co/manga/218784) (06:05 02 December 2026)
--   📖 Read chapter 99 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (06:00 02 December 2026)
--   📖 Read chapter 117 of [Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku](https://anilist.co/manga/180583) (05:57 02 December 2026)
--   📖 Read chapter 64 of [Became the Lout First Prince](https://anilist.co/manga/207089) (05:55 02 December 2026)
--   📖 Read chapter 28 of [The Regressor and the Saintess](https://anilist.co/manga/217902) (05:52 02 December 2026)
+-   📖 Read chapter 15 of [Madoseoreul Jupda Mabeopsaga Doeda](https://anilist.co/manga/217943) (06:44 03 December 2026)
+-   📖 Read chapter 11 of [Chowolmuje](https://anilist.co/manga/219032) (01:51 03 December 2026)
+-   📖 Read chapter 148 of [The Stellar Swordmaster](https://anilist.co/manga/170400) (01:48 03 December 2026)
+-   📖 Read chapter 341 of [Nano Machine](https://anilist.co/manga/120980) (01:37 03 December 2026)
+-   📖 Read chapter 26 of [I Married the Dragon I Killed](https://anilist.co/manga/214050) (01:34 03 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
