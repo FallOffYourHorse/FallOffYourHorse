@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 46 - 108 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (06:53 04 December 2026)
--   📖 Read chapter 81 of [More Than a Married Couple, but Not Lovers.](https://anilist.co/manga/105011) (03:54 04 December 2026)
--   📖 Read chapter 141 - 143 of [Helmut](https://anilist.co/manga/154782) (11:00 03 December 2026)
--   📖 Read chapter 198 - 199 of [The Return of the Disaster-Class Hero](https://anilist.co/manga/143056) (10:53 03 December 2026)
--   📖 Read chapter 15 of [Madoseoreul Jupda Mabeopsaga Doeda](https://anilist.co/manga/217943) (06:44 03 December 2026)
+-   📖 Read chapter 26 - 37 of [Na Honja EX-geup Sohwansu](https://anilist.co/manga/210414) (14:54 04 December 2026)
+-   📖 Read chapter 63 - 64 of [The Patron of Villains](https://anilist.co/manga/201009) (11:18 04 December 2026)
+-   📖 Read chapter 13 of [Cyberpunk Hyeopgaekjeon](https://anilist.co/manga/219549) (09:16 04 December 2026)
+-   📖 Read chapter 81 - 84 of [Regression of the Third Prince](https://anilist.co/manga/194672) (09:09 04 December 2026)
+-   📖 Read chapter 135 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (09:02 04 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
