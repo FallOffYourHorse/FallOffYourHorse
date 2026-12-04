@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 26 - 37 of [Na Honja EX-geup Sohwansu](https://anilist.co/manga/210414) (14:54 04 December 2026)
+-   📖 Read chapter 1 - 5 of [Bukbu Jeonseoneseo Gukbabeuro Saranamgi](https://anilist.co/manga/220523) (18:36 04 December 2026)
+-   📖 Plans to read [Bukbu Jeonseoneseo Gukbabeuro Saranamgi](https://anilist.co/manga/220523) (18:11 04 December 2026)
+-   📖 Read chapter 59 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (18:10 04 December 2026)
+-   📖 Read chapter 26 - 49 of [Na Honja EX-geup Sohwansu](https://anilist.co/manga/210414) (18:02 04 December 2026)
 -   📖 Read chapter 63 - 64 of [The Patron of Villains](https://anilist.co/manga/201009) (11:18 04 December 2026)
--   📖 Read chapter 13 of [Cyberpunk Hyeopgaekjeon](https://anilist.co/manga/219549) (09:16 04 December 2026)
--   📖 Read chapter 81 - 84 of [Regression of the Third Prince](https://anilist.co/manga/194672) (09:09 04 December 2026)
--   📖 Read chapter 135 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (09:02 04 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
