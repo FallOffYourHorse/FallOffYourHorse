@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 46 - 108 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (06:53 04 December 2026)
+-   📖 Read chapter 81 of [More Than a Married Couple, but Not Lovers.](https://anilist.co/manga/105011) (03:54 04 December 2026)
+-   📖 Read chapter 141 - 143 of [Helmut](https://anilist.co/manga/154782) (11:00 03 December 2026)
+-   📖 Read chapter 198 - 199 of [The Return of the Disaster-Class Hero](https://anilist.co/manga/143056) (10:53 03 December 2026)
 -   📖 Read chapter 15 of [Madoseoreul Jupda Mabeopsaga Doeda](https://anilist.co/manga/217943) (06:44 03 December 2026)
--   📖 Read chapter 11 of [Chowolmuje](https://anilist.co/manga/219032) (01:51 03 December 2026)
--   📖 Read chapter 148 of [The Stellar Swordmaster](https://anilist.co/manga/170400) (01:48 03 December 2026)
--   📖 Read chapter 341 of [Nano Machine](https://anilist.co/manga/120980) (01:37 03 December 2026)
--   📖 Read chapter 26 of [I Married the Dragon I Killed](https://anilist.co/manga/214050) (01:34 03 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
