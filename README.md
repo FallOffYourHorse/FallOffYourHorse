@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 26 - 27 of [Donjiral Necromancer](https://anilist.co/manga/218444) (12:57 05 December 2026)
--   📖 Read chapter 1 - 5 of [Bukbu Jeonseoneseo Gukbabeuro Saranamgi](https://anilist.co/manga/220523) (18:36 04 December 2026)
--   📖 Plans to read [Bukbu Jeonseoneseo Gukbabeuro Saranamgi](https://anilist.co/manga/220523) (18:11 04 December 2026)
--   📖 Read chapter 59 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (18:10 04 December 2026)
--   📖 Read chapter 26 - 49 of [Na Honja EX-geup Sohwansu](https://anilist.co/manga/210414) (18:02 04 December 2026)
+-   📖 Read chapter 1 - 17 of [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (20:28 05 December 2026)
+-   📖 Plans to read [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (18:11 05 December 2026)
+-   📖 Plans to read [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (18:11 05 December 2026)
+-   📖 Read chapter 119 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (17:16 05 December 2026)
+-   📖 Read chapter 170 of [Returned by the King](https://anilist.co/manga/170724) (17:12 05 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
