@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 1 of [Tianzai Zhaohuan Shi](https://anilist.co/manga/218937) (11:08 06 December 2026)
+-   📖 Plans to read [Tianzai Zhaohuan Shi](https://anilist.co/manga/218937) (11:07 06 December 2026)
+-   📖 Read chapter 84 of [The Executioner](https://anilist.co/manga/176845) (11:05 06 December 2026)
 -   📖 Read chapter 1 - 25 of [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (23:48 05 December 2026)
 -   📖 Plans to read [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (18:11 05 December 2026)
--   📖 Plans to read [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (18:11 05 December 2026)
--   📖 Read chapter 119 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (17:16 05 December 2026)
--   📖 Read chapter 170 of [Returned by the King](https://anilist.co/manga/170724) (17:12 05 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
