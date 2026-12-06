@@ -49,7 +49,7 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 17 of [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (20:28 05 December 2026)
+-   📖 Read chapter 1 - 25 of [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (23:48 05 December 2026)
 -   📖 Plans to read [Hugyejaneun Moreugetgo Healing-ina Haryeomnida](https://anilist.co/manga/214193) (18:11 05 December 2026)
 -   📖 Plans to read [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (18:11 05 December 2026)
 -   📖 Read chapter 119 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (17:16 05 December 2026)
