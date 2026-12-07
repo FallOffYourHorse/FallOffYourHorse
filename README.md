@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 4 of [Geu Huui Namja](https://anilist.co/manga/220675) (19:34 06 December 2026)
+-   📖 Plans to read [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (20:26 06 December 2026)
+-   📖 Read chapter 1 - 6 of [Geu Huui Namja](https://anilist.co/manga/220675) (20:25 06 December 2026)
 -   📖 Plans to read [Geu Huui Namja](https://anilist.co/manga/220675) (19:21 06 December 2026)
 -   📖 Read chapter 159 - 160 of [Killer Peter](https://anilist.co/manga/170688) (19:08 06 December 2026)
 -   📖 Read chapter 1 - 17 of [Hogamdoro Skill Boksa!](https://anilist.co/manga/217660) (18:59 06 December 2026)
--   📖 Read chapter 6 of [Moto Oshiego no Ninose-san](https://anilist.co/manga/219921) (13:09 06 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
