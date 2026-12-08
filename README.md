@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Plans to read [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (20:26 06 December 2026)
--   📖 Read chapter 1 - 6 of [Geu Huui Namja](https://anilist.co/manga/220675) (20:25 06 December 2026)
--   📖 Plans to read [Geu Huui Namja](https://anilist.co/manga/220675) (19:21 06 December 2026)
--   📖 Read chapter 159 - 160 of [Killer Peter](https://anilist.co/manga/170688) (19:08 06 December 2026)
--   📖 Read chapter 1 - 17 of [Hogamdoro Skill Boksa!](https://anilist.co/manga/217660) (18:59 06 December 2026)
+-   📖 Read chapter 13 - 14 of [Sinip Gongmuwoneun Villain Japgo Toegeunhamnida](https://anilist.co/manga/218531) (16:38 07 December 2026)
+-   📖 Read chapter 77 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (16:33 07 December 2026)
+-   📖 Read chapter 58 of [The Sword-Eating Swordmaster](https://anilist.co/manga/204435) (16:30 07 December 2026)
+-   📖 Read chapter 156 of [The Reborn Young Lord is an Assassin](https://anilist.co/manga/175262) (16:27 07 December 2026)
+-   📖 Read chapter 12 of [Mollangminjogui Cheonjae Gisa](https://anilist.co/manga/218784) (16:24 07 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
