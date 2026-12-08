@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 73 of [The White Tower’s Rogue Mage](https://anilist.co/manga/189264) (01:30 08 December 2026)
--   📖 Read chapter 182 of [The Novel's Extra](https://anilist.co/manga/152128) (01:27 08 December 2026)
--   📖 Read chapter 13 - 14 of [Sinip Gongmuwoneun Villain Japgo Toegeunhamnida](https://anilist.co/manga/218531) (16:38 07 December 2026)
--   📖 Read chapter 77 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (16:33 07 December 2026)
--   📖 Read chapter 58 of [The Sword-Eating Swordmaster](https://anilist.co/manga/204435) (16:30 07 December 2026)
+-   📖 Plans to read [The Bastard of Swordborne](https://anilist.co/manga/183855) (22:48 08 December 2026)
+-   📖 Read chapter 256 of [The Max Level Hero Strikes Back!](https://anilist.co/manga/125636) (14:12 08 December 2026)
+-   📖 Read chapter 138 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (14:01 08 December 2026)
+-   📖 Read chapter 24 of [Log Out-i Neomu Eoryeopda](https://anilist.co/manga/219190) (12:16 08 December 2026)
+-   📖 Read chapter 35 of [Neungnyeok Meokgo Level Up-neun Yeongjunim](https://anilist.co/manga/216292) (12:12 08 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
