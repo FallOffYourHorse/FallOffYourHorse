@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 1 - 46 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (05:47 09 December 2026)
+-   📖 Read chapter 65 of [Became the Lout First Prince](https://anilist.co/manga/207089) (22:54 08 December 2026)
+-   📖 Read chapter 197 of [The Infinite Mage](https://anilist.co/manga/159930) (22:50 08 December 2026)
 -   📖 Plans to read [The Bastard of Swordborne](https://anilist.co/manga/183855) (22:48 08 December 2026)
 -   📖 Read chapter 256 of [The Max Level Hero Strikes Back!](https://anilist.co/manga/125636) (14:12 08 December 2026)
--   📖 Read chapter 138 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (14:01 08 December 2026)
--   📖 Read chapter 24 of [Log Out-i Neomu Eoryeopda](https://anilist.co/manga/219190) (12:16 08 December 2026)
--   📖 Read chapter 35 of [Neungnyeok Meokgo Level Up-neun Yeongjunim](https://anilist.co/manga/216292) (12:12 08 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
