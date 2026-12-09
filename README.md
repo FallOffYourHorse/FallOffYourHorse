@@ -49,7 +49,7 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 46 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (05:47 09 December 2026)
+-   📖 Read chapter 1 - 110 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (22:31 09 December 2026)
 -   📖 Read chapter 65 of [Became the Lout First Prince](https://anilist.co/manga/207089) (22:54 08 December 2026)
 -   📖 Read chapter 197 of [The Infinite Mage](https://anilist.co/manga/159930) (22:50 08 December 2026)
 -   📖 Plans to read [The Bastard of Swordborne](https://anilist.co/manga/183855) (22:48 08 December 2026)
