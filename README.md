@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 10 of [Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake](https://anilist.co/manga/217046) (02:42 11 December 2026)
--   📖 Read chapter 38 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (01:05 11 December 2026)
--   📖 Read chapter 187 of [Singwahamkke Doraon Gisawangnim](https://anilist.co/manga/165287) (00:38 11 December 2026)
--   📖 Read chapter 111 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (13:20 10 December 2026)
--   📖 Read chapter 20 - 21 of [Battle for the World's End](https://anilist.co/manga/216894) (13:15 10 December 2026)
+-   📖 Read chapter 102 - 103 of [Doom Breaker](https://anilist.co/manga/136220) (17:35 11 December 2026)
+-   📖 Read chapter 58 of [Superhuman Streamer](https://anilist.co/manga/202499) (17:29 11 December 2026)
+-   📖 Read chapter 104 of [The Reincarnated Assassin Is a Swordmaster](https://anilist.co/manga/168823) (17:26 11 December 2026)
+-   📖 Read chapter 85 of [Regression of the Third Prince](https://anilist.co/manga/194672) (17:19 11 December 2026)
+-   📖 Read chapter 136 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (05:58 11 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
