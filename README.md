@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 72 of [Dragonnap](https://anilist.co/manga/203800) (10:56 10 December 2026)
--   📖 Read chapter 200 of [The Return of the Disaster-Class Hero](https://anilist.co/manga/143056) (10:49 10 December 2026)
--   📖 Read chapter 231 of [Pick Me Up](https://anilist.co/manga/159441) (10:44 10 December 2026)
--   📖 Read chapter 342 of [Nano Machine](https://anilist.co/manga/120980) (10:40 10 December 2026)
--   📖 Read chapter 319 of [Omniscient Reader](https://anilist.co/manga/119257) (10:37 10 December 2026)
+-   📖 Read chapter 10 of [Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake](https://anilist.co/manga/217046) (02:42 11 December 2026)
+-   📖 Read chapter 38 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (01:05 11 December 2026)
+-   📖 Read chapter 187 of [Singwahamkke Doraon Gisawangnim](https://anilist.co/manga/165287) (00:38 11 December 2026)
+-   📖 Read chapter 111 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (13:20 10 December 2026)
+-   📖 Read chapter 20 - 21 of [Battle for the World's End](https://anilist.co/manga/216894) (13:15 10 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
