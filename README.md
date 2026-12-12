@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 102 - 103 of [Doom Breaker](https://anilist.co/manga/136220) (17:35 11 December 2026)
--   📖 Read chapter 58 of [Superhuman Streamer](https://anilist.co/manga/202499) (17:29 11 December 2026)
--   📖 Read chapter 104 of [The Reincarnated Assassin Is a Swordmaster](https://anilist.co/manga/168823) (17:26 11 December 2026)
--   📖 Read chapter 85 of [Regression of the Third Prince](https://anilist.co/manga/194672) (17:19 11 December 2026)
--   📖 Read chapter 136 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (05:58 11 December 2026)
+-   📖 Read chapter 109 of [Ultimate Shut-in](https://anilist.co/manga/186019) (05:46 12 December 2026)
+-   📖 Read chapter 61 of [Reincarnated as the Grand Duke’s Third Son](https://anilist.co/manga/203471) (05:43 12 December 2026)
+-   📖 Read chapter 164 of [A Flame Reborn](https://anilist.co/manga/173233) (05:38 12 December 2026)
+-   📖 Read chapter 19 of [Saekkibuteo Sijakaneun Angmasaenghwal](https://anilist.co/manga/216731) (05:35 12 December 2026)
+-   📖 Read chapter 20 of [Yongsaneun Swil Su Eopda](https://anilist.co/manga/217324) (05:30 12 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
