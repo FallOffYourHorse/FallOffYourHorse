@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 109 of [Ultimate Shut-in](https://anilist.co/manga/186019) (05:46 12 December 2026)
--   📖 Read chapter 61 of [Reincarnated as the Grand Duke’s Third Son](https://anilist.co/manga/203471) (05:43 12 December 2026)
--   📖 Read chapter 164 of [A Flame Reborn](https://anilist.co/manga/173233) (05:38 12 December 2026)
--   📖 Read chapter 19 of [Saekkibuteo Sijakaneun Angmasaenghwal](https://anilist.co/manga/216731) (05:35 12 December 2026)
--   📖 Read chapter 20 of [Yongsaneun Swil Su Eopda](https://anilist.co/manga/217324) (05:30 12 December 2026)
+-   📺 Watched episode 1 - 2 of [The Apothecary Diaries](https://anilist.co/anime/161645) (03:27 13 December 2026)
+-   📺 Completed [A Wild Last Boss Appeared! Season 2](https://anilist.co/anime/204389) (02:47 13 December 2026)
+-   📖 Read chapter 29 of [Prologue-eseo 30-nyeoni Heulleotda](https://anilist.co/manga/214453) (02:25 13 December 2026)
+-   📖 Read chapter 117 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (02:21 13 December 2026)
+-   📖 Plans to read [The Back Alley Mage's Second Life](https://anilist.co/manga/196875) (02:17 13 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
