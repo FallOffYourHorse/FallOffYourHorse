@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📺 Watched episode 1 - 2 of [The Apothecary Diaries](https://anilist.co/anime/161645) (03:27 13 December 2026)
+-   📖 Read chapter 74 of [The White Tower’s Rogue Mage](https://anilist.co/manga/189264) (09:40 13 December 2026)
+-   📖 Read chapter 151 of [The Player Hides His Past](https://anilist.co/manga/166154) (09:37 13 December 2026)
+-   📺 Completed [The Apothecary Diaries](https://anilist.co/anime/161645) (07:27 13 December 2026)
+-   📺 Watched episode 1 - 23 of [The Apothecary Diaries](https://anilist.co/anime/161645) (07:17 13 December 2026)
 -   📺 Completed [A Wild Last Boss Appeared! Season 2](https://anilist.co/anime/204389) (02:47 13 December 2026)
--   📖 Read chapter 29 of [Prologue-eseo 30-nyeoni Heulleotda](https://anilist.co/manga/214453) (02:25 13 December 2026)
--   📖 Read chapter 117 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (02:21 13 December 2026)
--   📖 Plans to read [The Back Alley Mage's Second Life](https://anilist.co/manga/196875) (02:17 13 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
