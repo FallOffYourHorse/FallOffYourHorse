@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 74 of [The White Tower’s Rogue Mage](https://anilist.co/manga/189264) (09:40 13 December 2026)
--   📖 Read chapter 151 of [The Player Hides His Past](https://anilist.co/manga/166154) (09:37 13 December 2026)
--   📺 Completed [The Apothecary Diaries](https://anilist.co/anime/161645) (07:27 13 December 2026)
--   📺 Watched episode 1 - 23 of [The Apothecary Diaries](https://anilist.co/anime/161645) (07:17 13 December 2026)
--   📺 Completed [A Wild Last Boss Appeared! Season 2](https://anilist.co/anime/204389) (02:47 13 December 2026)
+-   📺 Watched episode 1 - 11 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (06:44 14 December 2026)
+-   📖 Read chapter 1 - 23 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (06:23 14 December 2026)
+-   📖 Plans to read [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (02:49 14 December 2026)
+-   📖 Read chapter 59 of [The Sword-Eating Swordmaster](https://anilist.co/manga/204435) (02:48 14 December 2026)
+-   📖 Read chapter 32 of [The Transfer Assassin](https://anilist.co/manga/213441) (02:46 14 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
