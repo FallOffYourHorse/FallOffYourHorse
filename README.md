@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📺 Watched episode 1 - 11 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (06:44 14 December 2026)
--   📖 Read chapter 1 - 23 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (06:23 14 December 2026)
--   📖 Plans to read [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (02:49 14 December 2026)
--   📖 Read chapter 59 of [The Sword-Eating Swordmaster](https://anilist.co/manga/204435) (02:48 14 December 2026)
--   📖 Read chapter 32 of [The Transfer Assassin](https://anilist.co/manga/213441) (02:46 14 December 2026)
+-   📺 Watched episode 12 - 13 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (04:30 15 December 2026)
+-   📖 Read chapter 1 - 8 of [Jeonjik Moksaga Isegyeeseo Saraganeun Beop](https://anilist.co/manga/220979) (00:28 15 December 2026)
+-   📖 Plans to read [Jeonjik Moksaga Isegyeeseo Saraganeun Beop](https://anilist.co/manga/220979) (23:24 14 December 2026)
+-   📖 Read chapter 36 of [Neungnyeok Meokgo Level Up-neun Yeongjunim](https://anilist.co/manga/216292) (23:23 14 December 2026)
+-   📖 Read chapter 183 of [The Novel's Extra](https://anilist.co/manga/152128) (23:22 14 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
