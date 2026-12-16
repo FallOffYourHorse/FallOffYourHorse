@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 198 of [The Infinite Mage](https://anilist.co/manga/159930) (01:42 16 December 2026)
--   📖 Read chapter 112 - 124 of [The Bastard of Swordborne](https://anilist.co/manga/183855) (01:34 16 December 2026)
--   📖 Read chapter 262 - 263 of [The World After the Fall](https://anilist.co/manga/144957) (18:16 15 December 2026)
--   📺 Watched episode 14 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (18:09 15 December 2026)
--   📖 Read chapter 118 of [The Regressed Mercenary Has a Plan](https://anilist.co/manga/182066) (17:43 15 December 2026)
+-   📖 Read chapter 27 of [Until No Demon Remains](https://anilist.co/manga/214315) (06:08 16 December 2026)
+-   📖 Read chapter 28 of [I Married the Dragon I Killed](https://anilist.co/manga/214050) (03:41 16 December 2026)
+-   📖 Read chapter 39 of [The Otherworldly Family Man](https://anilist.co/manga/211510) (03:37 16 December 2026)
+-   📖 Read chapter 42 of [Waiting in the Wheat Field](https://anilist.co/manga/214900) (03:31 16 December 2026)
+-   📖 Read chapter 157 of [The Reborn Young Lord is an Assassin](https://anilist.co/manga/175262) (03:20 16 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
