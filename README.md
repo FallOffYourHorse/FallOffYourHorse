@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 150 of [The Stellar Swordmaster](https://anilist.co/manga/170400) (07:29 17 December 2026)
+-   📖 Read chapter 343 of [Nano Machine](https://anilist.co/manga/120980) (07:26 17 December 2026)
+-   📖 Read chapter 232 of [Pick Me Up](https://anilist.co/manga/159441) (07:22 17 December 2026)
 -   📖 Read chapter 201 of [The Return of the Disaster-Class Hero](https://anilist.co/manga/143056) (23:41 16 December 2026)
 -   📖 Read chapter 77 of [Solo Leveling: Ragnarok](https://anilist.co/manga/179445) (23:30 16 December 2026)
--   📖 Read chapter 12 - 13 of [Chowolmuje](https://anilist.co/manga/219032) (20:31 16 December 2026)
--   📖 Read chapter 209 of [The Fragrant Flower Blooms With Dignity](https://anilist.co/manga/140475) (20:26 16 December 2026)
--   📖 Read chapter 101 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (20:22 16 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
