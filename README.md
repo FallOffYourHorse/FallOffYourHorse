@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 188 of [Singwahamkke Doraon Gisawangnim](https://anilist.co/manga/165287) (00:01 18 December 2026)
 -   📖 Read chapter 163 of [SSS-Class Revival Hunter](https://anilist.co/manga/128067) (23:56 17 December 2026)
 -   📖 Plans to read [My Life Turned Around: After I Was Betrayed and Framed, I Won the Heart of the Most Beautiful Girl at School](https://anilist.co/manga/193817) (23:52 17 December 2026)
 -   📖 Read chapter 86 of [The Executioner](https://anilist.co/manga/176845) (23:51 17 December 2026)
 -   📖 Read chapter 107 of [The Academy’s Sashimi Sword Master](https://anilist.co/manga/184502) (08:41 17 December 2026)
--   📖 Read chapter 150 of [The Stellar Swordmaster](https://anilist.co/manga/170400) (07:29 17 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
