@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 188 of [Singwahamkke Doraon Gisawangnim](https://anilist.co/manga/165287) (00:01 18 December 2026)
--   📖 Read chapter 163 of [SSS-Class Revival Hunter](https://anilist.co/manga/128067) (23:56 17 December 2026)
--   📖 Plans to read [My Life Turned Around: After I Was Betrayed and Framed, I Won the Heart of the Most Beautiful Girl at School](https://anilist.co/manga/193817) (23:52 17 December 2026)
--   📖 Read chapter 86 of [The Executioner](https://anilist.co/manga/176845) (23:51 17 December 2026)
--   📖 Read chapter 107 of [The Academy’s Sashimi Sword Master](https://anilist.co/manga/184502) (08:41 17 December 2026)
+-   📖 Read chapter 1 - 19 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (09:57 18 December 2026)
+-   📖 Read chapter 39 of [My Sister's Best Friend](https://anilist.co/manga/174315) (09:17 18 December 2026)
+-   📖 Read chapter 86 of [Regression of the Third Prince](https://anilist.co/manga/194672) (09:16 18 December 2026)
+-   📖 Read chapter 11 of [Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake](https://anilist.co/manga/217046) (09:14 18 December 2026)
+-   📖 Read chapter 137 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (09:13 18 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
