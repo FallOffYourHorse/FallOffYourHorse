@@ -49,7 +49,7 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 20 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (22:12 18 December 2026)
+-   📖 Read chapter 20 - 39 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:50 18 December 2026)
 -   📖 Read chapter 1 - 19 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (09:57 18 December 2026)
 -   📖 Read chapter 39 of [My Sister's Best Friend](https://anilist.co/manga/174315) (09:17 18 December 2026)
 -   📖 Read chapter 86 of [Regression of the Third Prince](https://anilist.co/manga/194672) (09:16 18 December 2026)
