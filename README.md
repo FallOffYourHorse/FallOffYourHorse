@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Plans to read [The Kept Man of the Princess Knight](https://anilist.co/manga/150203) (13:20 19 December 2026)
--   📖 Read chapter 20 - 59 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (11:29 19 December 2026)
--   📖 Read chapter 61 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (05:44 19 December 2026)
--   📖 Read chapter 39 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (03:49 19 December 2026)
--   📖 Read chapter 145 of [Helmut](https://anilist.co/manga/154782) (03:39 19 December 2026)
+-   📖 Read chapter 20 - 64 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:36 19 December 2026)
+-   📖 Read chapter 107 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (23:16 19 December 2026)
+-   📖 Read chapter 75 - 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (23:13 19 December 2026)
+-   📖 Read chapter 118 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (23:09 19 December 2026)
+-   📖 Read chapter 121 of [Genius Archer's Livestreaming](https://anilist.co/manga/180166) (23:03 19 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
