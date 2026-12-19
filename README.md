@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 20 - 39 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:50 18 December 2026)
+-   📖 Read chapter 20 - 47 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (06:30 19 December 2026)
+-   📖 Read chapter 61 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (05:44 19 December 2026)
+-   📖 Read chapter 39 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (03:49 19 December 2026)
+-   📖 Read chapter 145 of [Helmut](https://anilist.co/manga/154782) (03:39 19 December 2026)
 -   📖 Read chapter 1 - 19 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (09:57 18 December 2026)
--   📖 Read chapter 39 of [My Sister's Best Friend](https://anilist.co/manga/174315) (09:17 18 December 2026)
--   📖 Read chapter 86 of [Regression of the Third Prince](https://anilist.co/manga/194672) (09:16 18 December 2026)
--   📖 Read chapter 11 of [Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake](https://anilist.co/manga/217046) (09:14 18 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
