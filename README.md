@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 20 - 47 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (06:30 19 December 2026)
+-   📖 Plans to read [The Kept Man of the Princess Knight](https://anilist.co/manga/150203) (13:20 19 December 2026)
+-   📖 Read chapter 20 - 59 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (11:29 19 December 2026)
 -   📖 Read chapter 61 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (05:44 19 December 2026)
 -   📖 Read chapter 39 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (03:49 19 December 2026)
 -   📖 Read chapter 145 of [Helmut](https://anilist.co/manga/154782) (03:39 19 December 2026)
--   📖 Read chapter 1 - 19 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (09:57 18 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
