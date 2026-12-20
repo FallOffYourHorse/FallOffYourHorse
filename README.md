@@ -49,7 +49,7 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 20 - 64 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:36 19 December 2026)
+-   📖 Read chapter 20 - 70 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:53 19 December 2026)
 -   📖 Read chapter 107 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (23:16 19 December 2026)
 -   📖 Read chapter 75 - 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (23:13 19 December 2026)
 -   📖 Read chapter 118 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (23:09 19 December 2026)
