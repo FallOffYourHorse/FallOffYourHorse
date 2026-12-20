@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Plans to read [Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou](https://anilist.co/manga/221242) (13:03 20 December 2026)
+-   📖 Read chapter 1 - 7 of [Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda](https://anilist.co/manga/220852) (11:25 20 December 2026)
+-   📖 Plans to read [Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda](https://anilist.co/manga/220852) (11:10 20 December 2026)
+-   📖 Read chapter 286 - 290 of [I’m the Max-Level Newbie](https://anilist.co/manga/137280) (11:06 20 December 2026)
 -   📖 Read chapter 20 - 75 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (07:32 20 December 2026)
--   📖 Read chapter 69 of [The Reborn Prodigy of the Ducal Family](https://anilist.co/manga/201624) (07:11 20 December 2026)
--   📖 Read chapter 17 of [Madoseoreul Jupda Mabeopsaga Doeda](https://anilist.co/manga/217943) (06:12 20 December 2026)
--   📖 Read chapter 107 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (23:16 19 December 2026)
--   📖 Read chapter 75 - 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (23:13 19 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
