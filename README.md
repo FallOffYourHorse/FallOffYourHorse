@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 76 - 82 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:50 20 December 2026)
--   📖 Read chapter 116 of [The Dragon Slayer's Regression on Another Level](https://anilist.co/manga/185978) (23:25 20 December 2026)
--   📖 Read chapter 172 - 173 of [The Lazy Lord Masters the Sword](https://anilist.co/manga/135325) (23:21 20 December 2026)
--   📖 Plans to read [Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou](https://anilist.co/manga/221242) (13:03 20 December 2026)
--   📖 Read chapter 1 - 7 of [Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda](https://anilist.co/manga/220852) (11:25 20 December 2026)
+-   📖 Read chapter 76 - 83 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (11:22 21 December 2026)
+-   📖 Read chapter 66 - 67 of [My Gyaru Wife's Secrets](https://anilist.co/manga/169734) (11:16 21 December 2026)
+-   📖 Read chapter 162 of [Killer Peter](https://anilist.co/manga/170688) (11:13 21 December 2026)
+-   📖 Read chapter 79 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (11:03 21 December 2026)
+-   📖 Read chapter 56 of [There's No Such Thing as a Bad Lady](https://anilist.co/manga/206766) (11:00 21 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
