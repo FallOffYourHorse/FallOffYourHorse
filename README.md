@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 76 - 82 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:50 20 December 2026)
+-   📖 Read chapter 116 of [The Dragon Slayer's Regression on Another Level](https://anilist.co/manga/185978) (23:25 20 December 2026)
+-   📖 Read chapter 172 - 173 of [The Lazy Lord Masters the Sword](https://anilist.co/manga/135325) (23:21 20 December 2026)
 -   📖 Plans to read [Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou](https://anilist.co/manga/221242) (13:03 20 December 2026)
 -   📖 Read chapter 1 - 7 of [Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda](https://anilist.co/manga/220852) (11:25 20 December 2026)
--   📖 Plans to read [Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda](https://anilist.co/manga/220852) (11:10 20 December 2026)
--   📖 Read chapter 286 - 290 of [I’m the Max-Level Newbie](https://anilist.co/manga/137280) (11:06 20 December 2026)
--   📖 Read chapter 20 - 75 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (07:32 20 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
