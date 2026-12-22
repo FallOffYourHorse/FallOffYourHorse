@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📺 Watched episode 15 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (04:09 22 December 2026)
--   📖 Read chapter 76 - 83 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (11:22 21 December 2026)
--   📖 Read chapter 66 - 67 of [My Gyaru Wife's Secrets](https://anilist.co/manga/169734) (11:16 21 December 2026)
--   📖 Read chapter 162 of [Killer Peter](https://anilist.co/manga/170688) (11:13 21 December 2026)
--   📖 Read chapter 79 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (11:03 21 December 2026)
+-   📖 Read chapter 47 - 50 of [The Sword God's Livestream](https://anilist.co/manga/212619) (13:58 22 December 2026)
+-   📖 Read chapter 118 of [Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku](https://anilist.co/manga/180583) (13:47 22 December 2026)
+-   📖 Read chapter 119 of [The Regressed Mercenary Has a Plan](https://anilist.co/manga/182066) (10:43 22 December 2026)
+-   📖 Read chapter 257 - 258 of [The Max Level Hero Strikes Back!](https://anilist.co/manga/125636) (10:40 22 December 2026)
+-   📖 Read chapter 62 of [Reincarnated as the Grand Duke’s Third Son](https://anilist.co/manga/203471) (10:35 22 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
