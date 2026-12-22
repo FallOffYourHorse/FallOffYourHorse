@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📺 Watched episode 15 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (04:09 22 December 2026)
 -   📖 Read chapter 76 - 83 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (11:22 21 December 2026)
 -   📖 Read chapter 66 - 67 of [My Gyaru Wife's Secrets](https://anilist.co/manga/169734) (11:16 21 December 2026)
 -   📖 Read chapter 162 of [Killer Peter](https://anilist.co/manga/170688) (11:13 21 December 2026)
 -   📖 Read chapter 79 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (11:03 21 December 2026)
--   📖 Read chapter 56 of [There's No Such Thing as a Bad Lady](https://anilist.co/manga/206766) (11:00 21 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
