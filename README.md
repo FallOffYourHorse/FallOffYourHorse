@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 38 - 42 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (23:11 22 December 2026)
+-   📖 Read chapter 43 of [Waiting in the Wheat Field](https://anilist.co/manga/214900) (22:50 22 December 2026)
 -   📖 Read chapter 47 - 50 of [The Sword God's Livestream](https://anilist.co/manga/212619) (13:58 22 December 2026)
 -   📖 Read chapter 118 of [Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku](https://anilist.co/manga/180583) (13:47 22 December 2026)
 -   📖 Read chapter 119 of [The Regressed Mercenary Has a Plan](https://anilist.co/manga/182066) (10:43 22 December 2026)
--   📖 Read chapter 257 - 258 of [The Max Level Hero Strikes Back!](https://anilist.co/manga/125636) (10:40 22 December 2026)
--   📖 Read chapter 62 of [Reincarnated as the Grand Duke’s Third Son](https://anilist.co/manga/203471) (10:35 22 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
