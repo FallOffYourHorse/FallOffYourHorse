@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 38 - 58 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (11:51 23 December 2026)
+-   📖 Read chapter 45 of [Ichyeojin Deulpan](https://anilist.co/manga/211558) (10:58 23 December 2026)
 -   📖 Read chapter 102 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (07:09 23 December 2026)
 -   📖 Read chapter 20 of [Raising Hell from Day One](https://anilist.co/manga/216731) (07:05 23 December 2026)
 -   📖 Read chapter 29 of [I Married the Dragon I Killed](https://anilist.co/manga/214050) (04:04 23 December 2026)
--   📖 Read chapter 168 of [The Academy's Genius Swordsman](https://anilist.co/manga/167649) (04:00 23 December 2026)
--   📖 Read chapter 28 of [Until No Demon Remains](https://anilist.co/manga/214315) (03:58 23 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
