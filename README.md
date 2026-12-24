@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 78 of [Solo Leveling: Ragnarok](https://anilist.co/manga/179445) (03:41 24 December 2026)
--   📖 Read chapter 9 - 11 of [Geu Huui Namja](https://anilist.co/manga/220675) (18:43 23 December 2026)
--   📖 Read chapter 38 - 64 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (18:19 23 December 2026)
--   📖 Read chapter 45 of [Ichyeojin Deulpan](https://anilist.co/manga/211558) (10:58 23 December 2026)
--   📖 Read chapter 102 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (07:09 23 December 2026)
+-   📖 Reread chapter 98 - 113 of [Returned Soldier's Female Conquest Diary](https://anilist.co/manga/175754) (13:56 24 December 2026)
+-   📖 Read chapter 117 - 120 of [Synced for Pleasure](https://anilist.co/manga/187194) (13:19 24 December 2026)
+-   📖 Read chapter 29 - 49 of [Pleasurebound Princess](https://anilist.co/manga/203297) (13:15 24 December 2026)
+-   📖 Read chapter 6 of [Sekai Saikyou no Honoo Mahoutsukai](https://anilist.co/manga/219200) (11:22 24 December 2026)
+-   📖 Read chapter 22 - 23 of [The Warrior's Ballad](https://anilist.co/manga/217014) (11:17 24 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
