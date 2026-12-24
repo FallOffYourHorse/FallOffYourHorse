@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 78 of [Solo Leveling: Ragnarok](https://anilist.co/manga/179445) (03:41 24 December 2026)
 -   📖 Read chapter 9 - 11 of [Geu Huui Namja](https://anilist.co/manga/220675) (18:43 23 December 2026)
 -   📖 Read chapter 38 - 64 of [The Roguish Guard in a Medieval Fantasy](https://anilist.co/manga/182511) (18:19 23 December 2026)
 -   📖 Read chapter 45 of [Ichyeojin Deulpan](https://anilist.co/manga/211558) (10:58 23 December 2026)
 -   📖 Read chapter 102 of [The Apocalypse-Level Death Knight Returns](https://anilist.co/manga/195334) (07:09 23 December 2026)
--   📖 Read chapter 20 of [Raising Hell from Day One](https://anilist.co/manga/216731) (07:05 23 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
