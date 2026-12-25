@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 84 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (18:42 24 December 2026)
+-   📖 Read chapter 164 of [SSS-Class Revival Hunter](https://anilist.co/manga/128067) (00:04 25 December 2026)
+-   📖 Read chapter 84 - 92 of [The Civil Servant of the Sword Returns](https://anilist.co/manga/189667) (23:41 24 December 2026)
 -   📖 Reread chapter 98 - 113 of [Returned Soldier's Female Conquest Diary](https://anilist.co/manga/175754) (13:56 24 December 2026)
 -   📖 Read chapter 117 - 120 of [Synced for Pleasure](https://anilist.co/manga/187194) (13:19 24 December 2026)
 -   📖 Read chapter 29 - 49 of [Pleasurebound Princess](https://anilist.co/manga/203297) (13:15 24 December 2026)
--   📖 Read chapter 6 of [Sekai Saikyou no Honoo Mahoutsukai](https://anilist.co/manga/219200) (11:22 24 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
