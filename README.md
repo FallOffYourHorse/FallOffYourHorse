@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📺 Watched episode 16 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (03:00 27 December 2026)
+-   📖 Read chapter 108 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (01:14 27 December 2026)
+-   📖 Read chapter 119 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (01:11 27 December 2026)
 -   📖 Read chapter 146 of [Helmut](https://anilist.co/manga/154782) (21:10 26 December 2026)
 -   📖 Read chapter 189 - 190 of [Chained Soldier](https://anilist.co/manga/106064) (06:41 26 December 2026)
--   📖 Read chapter 32 of [Kkul Ppalgo Sipeun Cheonjae Gyosunim](https://anilist.co/manga/216732) (06:35 26 December 2026)
--   📖 Read chapter 77 of [The Villain's Survival Route](https://anilist.co/manga/187427) (06:32 26 December 2026)
--   📖 Read chapter 164 of [SSS-Class Revival Hunter](https://anilist.co/manga/128067) (00:04 25 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
