@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 70 of [The Reborn Prodigy of the Ducal Family](https://anilist.co/manga/201624) (19:00 27 December 2026)
--   📖 Read chapter 12 of [Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake](https://anilist.co/manga/217046) (06:47 27 December 2026)
--   📺 Watched episode 16 - 19 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (04:26 27 December 2026)
--   📖 Read chapter 108 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (01:14 27 December 2026)
--   📖 Read chapter 119 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (01:11 27 December 2026)
+-   📺 Watched episode 1 of [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) (11:02 28 December 2026)
+-   📺 Completed [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (10:01 28 December 2026)
+-   📺 Watched episode 20 - 23 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (09:52 28 December 2026)
+-   📖 Read chapter 19 of [Osananajimi wo Miru Me ga Kawatte Shimatta](https://anilist.co/manga/208851) (09:15 28 December 2026)
+-   📖 Read chapter 80 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (09:14 28 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
