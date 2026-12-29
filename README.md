@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📺 Watched episode 1 of [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) (11:02 28 December 2026)
--   📺 Completed [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (10:01 28 December 2026)
--   📺 Watched episode 20 - 23 of [The Apothecary Diaries Season 2](https://anilist.co/anime/176301) (09:52 28 December 2026)
--   📖 Read chapter 19 of [Osananajimi wo Miru Me ga Kawatte Shimatta](https://anilist.co/manga/208851) (09:15 28 December 2026)
--   📖 Read chapter 80 of [Kaikishita Ankoku Kenshi, Academy de Muzou Suru](https://anilist.co/manga/209644) (09:14 28 December 2026)
+-   📖 Read chapter 120 of [The Regressed Mercenary Has a Plan](https://anilist.co/manga/182066) (07:04 29 December 2026)
+-   📖 Read chapter 141 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (06:58 29 December 2026)
+-   📖 Read chapter 38 of [Neungnyeok Meokgo Level Up-neun Yeongjunim](https://anilist.co/manga/216292) (06:51 29 December 2026)
+-   📖 Read chapter 54 - 55 of [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (06:44 29 December 2026)
+-   📖 Read chapter 27 of [Log Out-i Neomu Eoryeopda](https://anilist.co/manga/219190) (06:19 29 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
