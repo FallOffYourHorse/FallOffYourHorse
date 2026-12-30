@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📺 Watched episode 2 of [Magic Knight Rayearth (2026)](https://anilist.co/anime/178868) (02:28 30 December 2026)
 -   📖 Read chapter 120 of [The Regressed Mercenary Has a Plan](https://anilist.co/manga/182066) (07:04 29 December 2026)
 -   📖 Read chapter 141 of [The Martial God Who Regressed Back to Level 2](https://anilist.co/manga/167834) (06:58 29 December 2026)
 -   📖 Read chapter 38 of [Neungnyeok Meokgo Level Up-neun Yeongjunim](https://anilist.co/manga/216292) (06:51 29 December 2026)
 -   📖 Read chapter 54 - 55 of [Bokun Meika no Hangyakusha: Aster](https://anilist.co/manga/210001) (06:44 29 December 2026)
--   📖 Read chapter 27 of [Log Out-i Neomu Eoryeopda](https://anilist.co/manga/219190) (06:19 29 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
