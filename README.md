@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 10 of [Jeonjik Moksaga Isegyeeseo Saraganeun Beop](https://anilist.co/manga/220979) (00:44 31 December 2026)
--   📖 Read chapter 138 of [The Extra’s Academy Survival Guide](https://anilist.co/manga/172619) (00:40 31 December 2026)
--   📖 Read chapter 62 of [Too Many Heroes for the Demon Lord](https://anilist.co/manga/202986) (00:36 31 December 2026)
--   📖 Read chapter 40 of [The Necromancer of the Renowned Swordmaster Family](https://anilist.co/manga/211928) (00:32 31 December 2026)
--   📖 Read chapter 67 of [The Patron of Villains](https://anilist.co/manga/201009) (00:27 31 December 2026)
+-   📖 Read chapter 87 - 88 of [Regression of the Third Prince](https://anilist.co/manga/194672) (11:37 01 January 2027)
+-   📖 Read chapter 4 of [Naragui Ildeungseok](https://anilist.co/manga/217654) (09:09 01 January 2027)
+-   📖 Read chapter 18 - 19 of [Joreop Hu Ban Chingudeureul Da Ttameogeum](https://anilist.co/manga/213751) (09:02 01 January 2027)
+-   📖 Read chapter 105 - 106 of [The Reincarnated Assassin Is a Swordmaster](https://anilist.co/manga/168823) (08:15 01 January 2027)
+-   📖 Read chapter 165 of [SSS-Class Revival Hunter](https://anilist.co/manga/128067) (08:08 01 January 2027)
 
 <!-- ANILIST_ACTIVITY:end -->
