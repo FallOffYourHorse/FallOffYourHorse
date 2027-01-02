@@ -49,10 +49,10 @@ I have an AniList to keep up with stuff I've watched and read!
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 10 of [Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou](https://anilist.co/manga/221242) (18:40 01 January 2027)
--   📖 Read chapter 87 - 89 of [Regression of the Third Prince](https://anilist.co/manga/194672) (13:44 01 January 2027)
--   📖 Read chapter 4 of [The Price of Desperation](https://anilist.co/manga/217654) (09:09 01 January 2027)
--   📖 Read chapter 18 - 19 of [Joreop Hu Ban Chingudeureul Da Ttameogeum](https://anilist.co/manga/213751) (09:02 01 January 2027)
--   📖 Read chapter 105 - 106 of [The Reincarnated Assassin Is a Swordmaster](https://anilist.co/manga/168823) (08:15 01 January 2027)
+-   📖 Read chapter 24 of [Space Vanguard: Beyond Human](https://anilist.co/manga/216758) (14:39 02 January 2027)
+-   📖 Read chapter 44 of [Waiting in the Wheat Field](https://anilist.co/manga/214900) (12:40 02 January 2027)
+-   📖 Read chapter 41 of [The Otherworldly Family Man](https://anilist.co/manga/211510) (11:49 02 January 2027)
+-   📖 Read chapter 152 of [The Stellar Swordmaster](https://anilist.co/manga/170400) (11:46 02 January 2027)
+-   📖 Read chapter 322 of [Omniscient Reader](https://anilist.co/manga/119257) (11:41 02 January 2027)
 
 <!-- ANILIST_ACTIVITY:end -->
